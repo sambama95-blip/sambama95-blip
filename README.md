@@ -11,7 +11,7 @@ Now I build AI agents through **Irontarn**: small bots that each do one job well
 - **[GL Mapper](https://x.ai/bot/m9GmrWjS1JMfRQrmGV8Pc)** maps payroll-register or bank and card statement lines to GL accounts, asks instead of guessing, and builds a balanced journal entry for QuickBooks, Xero, NetSuite or CSV.
 - **[Shortlist](https://x.ai/bot/wEerGLse70VEHkZeMRdIp)** screens resumes for small and mid-size employers and ranks a shortlist with reasons.
 - **[Head of HR](https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI)** gives plainspoken HR guidance backed by cited official rules.
-- **[Field Map](https://shiny-octo-spork-cyan.vercel.app)** maps any fields to produce a file.
+- **[Field Map](https://shiny-octo-spork-cyan.vercel.app)** maps any fields to produce a file. To try it, open the app, enter the demo password from [this file](https://github.com/sambama95-blip/shiny-octo-spork/blob/main/field-map/docs/ACCESS.txt), click Enter Field Map, then pick a sample extract type or upload a CSV.
 
 ## Featured build: My Memorable Life
 
